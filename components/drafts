@@ -1,0 +1,14 @@
+<section className="butler-showcase">
+  <div className="showcase-label">
+    MEET YOUR NEW COWORKER
+  </div>
+
+  <div className="showcase-model">
+    <Butler3D />
+  </div>
+
+  <div className="showcase-bottom">
+    <p>It watches. It learns. It works.</p>
+    <span>SCROLL TO EXPLORE ↓</span>
+  </div>
+</section>
